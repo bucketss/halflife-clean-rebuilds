@@ -6,7 +6,7 @@
 "skyname" "sienna"
 "classname" "worldspawn"
 "classname" "worldspawn"
-"wad" ""
+"wad" "arrowsblk.wad"
 {
 ( 2168 -121 317 ) ( 2168 -121 316 ) ( 2176 -128 317 ) CLIP [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 448 0 155 ) ( 448 0 479 ) ( 448 -1656 479 ) CLIP [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1

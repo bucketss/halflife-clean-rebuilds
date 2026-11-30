@@ -5,7 +5,7 @@
 "classname" "worldspawn"
 "MaxRange" "4096"
 "classname" "worldspawn"
-"wad" ""
+"wad" "arrowsblk.wad"
 {
 ( 1536 -352 760 ) ( 1536 2432 760 ) ( -1600 2432 760 ) CLIP [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( -1600 2432 760 ) ( 1536 2432 760 ) ( 1536 2432 768 ) CLIP [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1

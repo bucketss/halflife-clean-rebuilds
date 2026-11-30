@@ -5,7 +5,7 @@
 "skyname" "london"
 "maxrange" "10000"
 "classname" "worldspawn"
-"wad" ""
+"wad" "arrowsblk.wad"
 {
 ( 320 -920 384 ) ( 320 -360 384 ) ( -232 -360 384 ) CLIP [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( -232 -920 640 ) ( 320 -920 640 ) ( 320 -920 384 ) CLIP [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1

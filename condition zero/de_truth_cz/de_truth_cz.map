@@ -10,7 +10,7 @@
 "bsp_options" "-texdata 8192"
 "MaxRange" "9999"
 "classname" "worldspawn"
-"wad" ""
+"wad" "arrowsblk.wad"
 {
 ( -820 544 672 ) ( 432 544 672 ) ( 432 544 92 ) CLIP [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( -820 832 92 ) ( -820 832 672 ) ( -820 544 672 ) CLIP [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1

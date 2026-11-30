@@ -7,7 +7,7 @@
 "skyname" "jungle"
 "classname" "worldspawn"
 "classname" "worldspawn"
-"wad" ""
+"wad" "arrowsblk.wad"
 {
 ( -3776 -2464 336 ) ( 1504 -2464 336 ) ( 1504 -2464 56 ) CLIP [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1504 -2464 56 ) ( 1504 2016 56 ) ( -3776 2016 56 ) CLIP [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
